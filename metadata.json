@@ -1,0 +1,5 @@
+{
+  "name": "UniMart - Smart Marketplace",
+  "description": "A multi-role marketplace for buying, renting, and repairing products with secure ID verification for rentals.",
+  "requestFramePermissions": ["camera"]
+}
